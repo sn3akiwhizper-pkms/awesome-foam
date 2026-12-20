@@ -89,6 +89,7 @@ This section is about theories and principles of knowledge management systems in
 - [Digital Gardening Tools & Resources](https://github.com/MaggieAppleton/digital-gardeners): list of resources for building and maintaining a digital garden
 - [Awesome Knowledge Management List](https://github.com/brettkromkamp/awesome-knowledge-management): list of PKMS resources with a bias towards Contextualise
 - [Awesome Knowledge Graphs List](https://github.com/frutik/awesome-knowledge-graphs): Resources about the theory of knowledge graphs and their use at scale
+- [ReMynd](https://remyndai.com): macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Personal Knowledge Management System Reading
 
